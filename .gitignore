@@ -1,0 +1,23 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Virtualenv
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Local usage log
+usage.jsonl
+
+# Editor / OS / IDE
+.vscode/
+.idea/
+.claude/
+.DS_Store
+Thumbs.db
