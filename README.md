@@ -12,6 +12,16 @@ hf_oauth_scopes:
 
 # Answer Arena
 
+<!-- badges-start -->
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=flat)](LICENSE)
+[![Python](https://img.shields.io/badge/python-3.10%2B-blue?logo=python&logoColor=white&style=flat)](https://www.python.org/)
+[![Gradio](https://img.shields.io/badge/Gradio-4.44.0-F97316?logo=gradio&logoColor=white&style=flat)](https://gradio.app/)
+[![🤗 Spaces](https://img.shields.io/badge/%F0%9F%A4%97%20Spaces-aelena%2Fanswer--arena-yellow?style=flat)](https://huggingface.co/spaces/aelena/answer-arena)
+[![Last commit](https://img.shields.io/github/last-commit/aelena/answer-arena?style=flat)](https://github.com/aelena/answer-arena/commits/main)
+[![Repo size](https://img.shields.io/github/repo-size/aelena/answer-arena?style=flat)](https://github.com/aelena/answer-arena)
+[![Open issues](https://img.shields.io/github/issues/aelena/answer-arena?style=flat)](https://github.com/aelena/answer-arena/issues)
+<!-- badges-end -->
+
 Fan one prompt out to multiple LLMs in parallel, rank with a judge model, track per-model token spend. Two modes: **Single** (one prompt, free-form judge ranking) and **Batch** (xlsx of question + canonical answer, scored on semantic / lexical / length / quality, plus style if provided). Restricted to Hugging Face PRO users.
 
 ## Architecture
